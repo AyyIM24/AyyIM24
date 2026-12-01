@@ -86,11 +86,7 @@ AWS Academy Cloud Virtual Internship · Android Developer, Palo Alto and Fortine
 
 ---
 
-## 📊 GitHub stats
-
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AyyIM24&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyyIM24&layout=compact&theme=github_dark&hide_border=true&langs_count=6" />
 </div>
 
 <div align="center">
