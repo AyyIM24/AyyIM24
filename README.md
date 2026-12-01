@@ -11,6 +11,7 @@ Paste into README.md of your EXISTING profile repo: github.com/AyyIM24/AyyIM24
 Delete this comment after pasting. The one TODO is your portfolio link, if aimportfolio is deployed.
 -->
 <div align="center">
+  
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Java+%2B+Spring+Boot+%7C+React+%7C+Python+%2B+FastAPI;Explainable+AI+and+healthcare+projects;Looking+for+an+SDE+%2F+Full-Stack+internship)](https://git.io/typing-svg)
 
 </div>
@@ -96,8 +97,6 @@ AWS Academy Cloud Virtual Internship · Android Developer, Palo Alto and Fortine
 ---
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" />
 
 *"Code is like humor. When you have to explain it, it's bad." — Cory House*
 
