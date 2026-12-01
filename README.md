@@ -11,9 +11,6 @@ Paste into README.md of your EXISTING profile repo: github.com/AyyIM24/AyyIM24
 Delete this comment after pasting. The one TODO is your portfolio link, if aimportfolio is deployed.
 -->
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ayyan%20Iqbal%20Muqadam&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20Web%20%7C%20Open%20to%20Internships&descAlignY=58&descSize=16" />
-
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Java+%2B+Spring+Boot+%7C+React+%7C+Python+%2B+FastAPI;Explainable+AI+and+healthcare+projects;Looking+for+an+SDE+%2F+Full-Stack+internship)](https://git.io/typing-svg)
 
 </div>
@@ -96,8 +93,6 @@ AWS Academy Cloud Virtual Internship · Android Developer, Palo Alto and Fortine
 </div>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" />
-</div>
 ---
 
 <div align="center">
